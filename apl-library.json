@@ -1,0 +1,20 @@
+{
+  "name": "discord",
+  "package": "discord.py",
+  "version": "1.0.0",
+  "title": "مكتبة discord — بوتات ديسكورد للغة APL",
+  "description": "بوتات ديسكورد. كلمات عربية للغة APL تلف حزمة discord.",
+  "entry": "discord_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "discord.py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "discord"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-discord"
+}
